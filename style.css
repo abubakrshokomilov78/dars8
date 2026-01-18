@@ -1,0 +1,61 @@
+*{
+    text-align: center;
+}
+
+.parag1{
+    color: darkblue;
+}
+
+.parag2{
+    background-color: black;background-size: 70px;border-radius: 15px;font-size: x-large;
+}
+
+.parag3{
+    color: white;
+}
+
+.parag4{
+    background-color: red;font-size: xx-large;border-radius: 15px;
+}
+
+.parag5{
+    color: black;border-radius: 15px;
+}
+.parag6{
+    color: black;border-radius: 15px;
+}
+
+.parag7{
+    color: white;
+}
+
+.parag8{
+    color:white;border-radius: 15px;background-color: black;font-size: xx-large;
+}
+    
+.parag9{
+    color:white;border-radius: 15px;background-color: red;font-size: xx-large;
+}
+.parag10{
+    color: white;background-color: green;border-radius: 15px;font-size: xx-large;
+}
+
+.parag11{
+    color: black;background-color: black;font-size: xx-large;
+}
+
+.parag11{
+    color: black;background-color: black;font-size:x-large;
+}
+
+.parag12{
+    color: thistle;
+}
+
+.parag13{
+    color: thistle;background-color: blue;
+}
+
+.parag14{
+    color: white;background-color: yellow;font-size: xx-large;
+}
